@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f0fdf4 0%, #f8fafc 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  a,
+  li,
+  span,
+  button {
+    @apply tracking-tight;
+  }
+}
+
+.field {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 10px 12px;
+  color: #0f172a;
+  outline: none;
+}
+
+.field:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.10);
+}
+
+.dark .field {
+  border-color: rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f1f5f9;
+}
+
+.markdown p { margin: 0.35rem 0; }
+.markdown ul, .markdown ol { margin: 0.5rem 0; padding-right: 1.25rem; }
+.markdown ul { list-style: disc; }
+.markdown ol { list-style: decimal; }
+.markdown pre { overflow-x: auto; border-radius: 12px; background: #0f172a; color: #f8fafc; padding: 12px; margin: 10px 0; }
+.markdown code:not(pre code) { border-radius: 5px; background: rgba(148, 163, 184, 0.18); padding: 2px 5px; }

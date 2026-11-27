@@ -1,0 +1,27 @@
+{
+  "name": "efhamny",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace web",
+    "dev:server": "npm run dev --workspace server",
+    "build:web": "npm run build --workspace web",
+    "build:server": "npm run build --workspace server",
+    "typecheck:web": "npm run typecheck --workspace web",
+    "typecheck:server": "npm run typecheck --workspace server",
+    "prisma:generate": "npm run prisma:generate --workspace server"
+  },
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-gnu": "^4.68.4"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@google/genai": "^3.6.0"
+  }
+}
