@@ -15,9 +15,6 @@
     "typecheck:server": "npm run typecheck --workspace server",
     "prisma:generate": "npm run prisma:generate --workspace server"
   },
-  "devDependencies": {
-    "@rollup/rollup-win32-x64-gnu": "^4.68.4"
-  },
   "dependencies": {
     "@capacitor/android": "^8.6.2",
     "@capacitor/cli": "^8.6.2",
